@@ -1,157 +1,157 @@
 {
-    "2026-07-18": {
-        "review_count": 112,
-        "total_time_ms": 1457184,
-        "success_count": 110
-    },
-    "2026-07-19": {
-        "review_count": 114,
-        "total_time_ms": 1489884,
-        "success_count": 104
-    },
-    "2026-07-20": {
-        "review_count": 80,
-        "total_time_ms": 557867,
-        "success_count": 76
-    },
-    "2026-07-21": {
-        "review_count": 45,
-        "total_time_ms": 143975,
-        "success_count": 45
-    },
-    "2026-07-22": {
-        "review_count": 190,
-        "total_time_ms": 1804339,
-        "success_count": 170
-    },
-    "2026-07-23": {
+    "2026-10-30": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-07-24": {
-        "review_count": 164,
-        "total_time_ms": 687449,
-        "success_count": 160
-    },
-    "2026-07-25": {
+    "2026-10-31": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-07-26": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-01": {
+        "review_count": 64,
+        "total_time_ms": 1420000,
+        "success_count": 51
     },
-    "2026-07-27": {
-        "review_count": 122,
-        "total_time_ms": 1016656,
-        "success_count": 119
+    "2026-11-02": {
+        "review_count": 118,
+        "total_time_ms": 2094000,
+        "success_count": 95
     },
-    "2026-07-28": {
-        "review_count": 106,
-        "total_time_ms": 475000,
-        "success_count": 96
+    "2026-11-03": {
+        "review_count": 132,
+        "total_time_ms": 1455000,
+        "success_count": 102
     },
-    "2026-07-29": {
-        "review_count": 46,
-        "total_time_ms": 100000,
-        "success_count": 46
+    "2026-11-04": {
+        "review_count": 188,
+        "total_time_ms": 3623988,
+        "success_count": 148
     },
-    "2026-07-30": {
+    "2026-11-05": {
+        "review_count": 77,
+        "total_time_ms": 1366881,
+        "success_count": 64
+    },
+    "2026-11-06": {
+        "review_count": 312,
+        "total_time_ms": 4364078,
+        "success_count": 235
+    },
+    "2026-11-07": {
         "review_count": 1,
-        "total_time_ms": 4801,
+        "total_time_ms": 34000,
         "success_count": 1
     },
-    "2026-07-31": {
+    "2026-11-08": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-01": {
+    "2026-11-09": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-02": {
-        "review_count": 154,
-        "total_time_ms": 1096000,
-        "success_count": 153
-    },
-    "2026-08-03": {
+    "2026-11-10": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-04": {
-        "review_count": 73,
-        "total_time_ms": 297000,
-        "success_count": 70
-    },
-    "2026-08-05": {
+    "2026-11-11": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-06": {
+    "2026-11-12": {
+        "review_count": 190,
+        "total_time_ms": 2519349,
+        "success_count": 110
+    },
+    "2026-11-13": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-07": {
+    "2026-11-14": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-08": {
+    "2026-11-15": {
+        "review_count": 184,
+        "total_time_ms": 3457455,
+        "success_count": 142
+    },
+    "2026-11-16": {
         "review_count": 0,
         "total_time_ms": 0,
         "success_count": 0
     },
-    "2026-08-09": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-17": {
+        "review_count": 1,
+        "total_time_ms": 8000,
+        "success_count": 1
     },
-    "2026-08-10": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-18": {
+        "review_count": 20,
+        "total_time_ms": 237036,
+        "success_count": 14
     },
-    "2026-08-11": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-19": {
+        "review_count": 70,
+        "total_time_ms": 549590,
+        "success_count": 51
     },
-    "2026-08-12": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-20": {
+        "review_count": 105,
+        "total_time_ms": 1078684,
+        "success_count": 80
     },
-    "2026-08-13": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-21": {
+        "review_count": 234,
+        "total_time_ms": 2656744,
+        "success_count": 156
     },
-    "2026-08-14": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-22": {
+        "review_count": 145,
+        "total_time_ms": 1700806,
+        "success_count": 121
     },
-    "2026-08-15": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-23": {
+        "review_count": 141,
+        "total_time_ms": 1533753,
+        "success_count": 136
     },
-    "2026-08-16": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-24": {
+        "review_count": 107,
+        "total_time_ms": 1176869,
+        "success_count": 92
     },
-    "2026-08-17": {
-        "review_count": 0,
-        "total_time_ms": 0,
-        "success_count": 0
+    "2026-11-25": {
+        "review_count": 88,
+        "total_time_ms": 1003404,
+        "success_count": 74
+    },
+    "2026-11-26": {
+        "review_count": 106,
+        "total_time_ms": 1397356,
+        "success_count": 75
+    },
+    "2026-11-27": {
+        "review_count": 156,
+        "total_time_ms": 1880049,
+        "success_count": 119
+    },
+    "2026-11-28": {
+        "review_count": 184,
+        "total_time_ms": 2833459,
+        "success_count": 131
+    },
+    "2026-11-29": {
+        "review_count": 114,
+        "total_time_ms": 1595701,
+        "success_count": 92
     }
 }
