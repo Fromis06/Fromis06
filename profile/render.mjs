@@ -959,6 +959,7 @@ const outDir = new URL('profile/cards/', root);
 await rm(outDir, { recursive: true, force: true });
 await mkdir(outDir, { recursive: true });
 const labels = {};
+const hashes = {};
 
 for (const [name, draw] of cards) {
   for (const [mode, theme] of Object.entries(THEMES)) {
@@ -970,12 +971,13 @@ for (const [name, draw] of cards) {
       throw new Error(`Forbidden keyboard icon detected in ${name}-${mode}`);
     }
     labels[name] = svg.match(/aria-label="([^"]*)"/)[1];
+    hashes[`${name}-${mode}`] = createHash('sha1').update(svg).digest('hex').slice(0, 8);
     await writeFile(new URL(`${name}-${mode}.svg`, outDir), svg);
   }
 }
 
 const picture = (name, width) =>
-  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" width="${width}" alt="${labels[name]}"></picture>`;
+  `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg?v=${hashes[`${name}-dark`]}"><img src="profile/cards/${name}-light.svg?v=${hashes[`${name}-light`]}" width="${width}" alt="${labels[name]}"></picture>`;
 const linked = (name, width, url) => (url ? `<a href="${esc(url)}">${picture(name, width)}</a>` : picture(name, width));
 const row = (...items) => `<p align="center">\n${items.join('\n')}\n</p>`;
 

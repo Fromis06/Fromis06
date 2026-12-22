@@ -9,7 +9,7 @@ async function page(still) {
   const readme = await readFile(new URL('README.md', root), 'utf8');
   const column = (mode) => {
     const html = readme.replace(
-      /<picture><source [^>]*><img src="([^"]+)-light\.svg"([^>]*)><\/picture>/g,
+      /<picture><source [^>]*><img src="([^"]+)-light\.svg(?:\?[^"]*)?"([^>]*)><\/picture>/g,
       `<img src="$1-${mode}.svg${still ? '?static' : ''}"$2>`,
     );
     return `<section class="${mode}"><h2>${mode}</h2><article>${html}</article></section>`;
