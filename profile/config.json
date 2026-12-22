@@ -1,0 +1,102 @@
+{
+  "username": "Fromis06",
+  "name": "FROMIS06",
+  "displayName": "Le Thanh Danh",
+  "role": "Software & Data Engineer · Streaming Systems & Cloud",
+  "subtitle": "SE @ UIT · Systems & Strength Optimizer · Learning Japanese",
+  "location": "Ho Chi Minh City, Viet Nam · UTC+7",
+  "status": "LIVE // GO · PYTHON · KAFKA · ANKI",
+  "accent": null,
+  "photo": {
+    "file": "profile/photo.jpg",
+    "mode": "portrait"
+  },
+  "excludeLanguages": ["HTML", "CSS"],
+  "about": [
+    {
+      "branch": "main",
+      "ref": "HEAD -> main",
+      "message": "build: Prismio adaptive Go CDC engine for PostgreSQL",
+      "date": "now"
+    },
+    {
+      "branch": "discipline",
+      "ref": "life/ja",
+      "message": "study: daily Japanese spaced repetition via Anki",
+      "date": "30d log"
+    },
+    {
+      "branch": "main",
+      "ref": "",
+      "message": "focus: Go, Python, Kafka, Redis & AWS streaming infra",
+      "date": "2026"
+    },
+    {
+      "branch": "discipline",
+      "ref": "life/gym",
+      "message": "train: progressive overload — show up every day",
+      "date": "daily"
+    },
+    {
+      "branch": "main",
+      "ref": "",
+      "message": "init: Software Engineering @ UIT — optimizing systems",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Go", "layer": "CORE", "primary": true },
+    { "name": "Python", "layer": "CORE", "primary": true },
+    { "name": "C", "layer": "CORE" },
+    { "name": "JavaScript", "layer": "CORE" },
+    { "name": "PostgreSQL", "layer": "DATA" },
+    { "name": "Apache Kafka", "layer": "DATA" },
+    { "name": "Redis", "layer": "DATA" },
+    { "name": "SQL Server", "layer": "DATA" },
+    { "name": "Docker", "layer": "INFRA" },
+    { "name": "AWS", "layer": "INFRA" },
+    { "name": "Git", "layer": "INFRA" },
+    { "name": "Linux", "layer": "INFRA" },
+    { "name": "FastAPI", "layer": "APP" },
+    { "name": "React", "layer": "APP" },
+    { "name": "Swift", "layer": "APP" },
+    { "name": "Anki", "layer": "APP" }
+  ],
+  "projects": [
+    {
+      "name": "Prismio",
+      "url": "https://github.com/Fromis06/Prismio",
+      "description": "Lightweight Go Change Data Capture (CDC) engine for real-time PostgreSQL replication with adaptive batching.",
+      "language": "Go",
+      "tags": ["PostgreSQL", "pglogrepl", "CDC"]
+    },
+    {
+      "name": "Subtitle-studio",
+      "url": "https://github.com/Fromis06/Subtitle-studio",
+      "description": "Go and Python desktop app that extracts hardcoded video subtitles into SRT files using OpenCV and EasyOCR.",
+      "language": "Python",
+      "tags": ["Go", "OpenCV", "EasyOCR"]
+    },
+    {
+      "name": "Anki-Builder",
+      "url": "https://github.com/Fromis06/Anki-Builder",
+      "description": "Visual drag-and-drop desktop studio for Anki card layouts with recursive CSS Grid and live HTML/CSS export.",
+      "language": "JavaScript",
+      "tags": ["Anki", "CSS Grid", "Desktop"]
+    },
+    {
+      "name": "physionet2026-edge-sleep-benchmark",
+      "url": "https://github.com/Fromis06/physionet2026-edge-sleep-benchmark",
+      "description": "Edge-inference benchmark for the George B. Moody PhysioNet Challenge 2026.",
+      "language": "Python",
+      "tags": ["Edge AI", "PhysioNet", "Benchmark"]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/Fromis06",
+    "linkedin": "https://www.linkedin.com/in/lethanhdanh819/",
+    "leetcode": "https://leetcode.com/fromis06/",
+    "email": "danhle819@gmail.com"
+  },
+  "quote": "Keep moving forward, one small step at a time. Guard a resilient heart, and trust the journey."
+}
