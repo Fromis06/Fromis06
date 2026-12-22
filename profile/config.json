@@ -5,7 +5,7 @@
   "role": "Software & Data Engineer · Streaming Systems & Cloud",
   "subtitle": "SE @ UIT · Systems & Strength Optimizer · Learning Japanese",
   "location": "Ho Chi Minh City, Viet Nam · UTC+7",
-  "status": "LIVE // GO · PYTHON · KAFKA · ANKI",
+  "status": "LIVE // GO · PYTHON · KAFKA · CLOUD",
   "accent": null,
   "photo": {
     "file": "profile/photo.jpg",
@@ -16,7 +16,7 @@
     {
       "branch": "main",
       "ref": "HEAD -> main",
-      "message": "build: Prismio adaptive Go CDC engine for PostgreSQL",
+      "message": "Aim to better life",
       "date": "now"
     },
     {
@@ -60,7 +60,7 @@
     { "name": "FastAPI", "layer": "APP" },
     { "name": "React", "layer": "APP" },
     { "name": "Swift", "layer": "APP" },
-    { "name": "Anki", "layer": "APP" }
+    { "name": "OpenCV", "layer": "APP" }
   ],
   "projects": [
     {

@@ -358,19 +358,19 @@ const PIXEL_FONT = {
 const portrait = await portraitPixels();
 
 function header(theme, mode) {
-  const c = card(1280, 440, theme, 13);
+  const c = card(1280, 420, theme, 13);
   const [sq0, a, b, d, e] = theme.sq;
   const ramp = [a, mix(a, b, 0.5), b, mix(b, d, 0.5), d, mix(d, e, 0.5), e];
   const occupied = new Map(portrait.map((p) => [`${p.col},${p.row}`, p]));
 
   // Subtle frame backing behind portrait
-  c.add(c.rect(28, 32, 374, 374, mix(theme.card, theme.sq[0], 0.45), ` stroke="${theme.border}" stroke-width="1.5"`, 14));
+  c.add(c.rect(28, 23, 374, 374, mix(theme.card, theme.sq[0], 0.45), ` stroke="${theme.border}" stroke-width="1.5"`, 14));
 
   for (let row = 0; row < 40; row++) {
     for (let col = 0; col < 40; col++) {
       const p = occupied.get(`${col},${row}`);
       const x = 36 + col * 9;
-      const y = 40 + row * 9;
+      const y = 31 + row * 9;
       if (!p) {
         c.add(c.rect(x, y, 7.6, 7.6, sq0, '', 2));
       } else {
@@ -380,20 +380,18 @@ function header(theme, mode) {
     }
   }
 
-  // Right telemetry strip
+  // Right telemetry strip & matrix styles
   c.css.push(
     '.pulse{animation:pulse 2.6s ease-in-out infinite}',
     '@keyframes pulse{0%,100%{opacity:1}50%{opacity:.28}}',
     '.noise{animation-name:noise}.lit{animation-name:lit}',
     '@keyframes noise{0%,14%{opacity:1}26%,92%{opacity:0}100%{opacity:1}}',
     '@keyframes lit{0%{opacity:0}4%,90%{opacity:1}96%,100%{opacity:0}}',
-    '.pkt{animation:pkt 2.8s ease-in-out infinite}',
-    '@keyframes pkt{0%,18%{opacity:.18;transform:scale(.82)}34%,52%{opacity:1;transform:scale(1.12)}70%,100%{opacity:.18;transform:scale(.82)}}',
   );
 
-  c.add(c.rect(453, 38, 12, 12, theme.sq[3], ' class="pulse"', 3));
-  c.add(c.text(475, 50, config.status, { size: 15, fill: theme.sq[3], bold: true }));
-  c.add(c.text(1218, 50, config.location, { size: 15, fill: theme.sub, anchor: 'end' }));
+  c.add(c.rect(434, 42, 12, 12, theme.sq[3], ' class="pulse"', 3));
+  c.add(c.text(456, 54, config.status, { size: 15, fill: theme.sq[3], bold: true }));
+  c.add(c.text(1246, 54, config.location, { size: 15, fill: theme.sub, anchor: 'end' }));
 
   // 5x7 Pixel-Matrix Name (FROMIS06)
   const name = [...config.name.toUpperCase()].slice(0, 8);
@@ -407,10 +405,10 @@ function header(theme, mode) {
   width -= 1;
   const cols = width + 4;
   const rows = 11;
-  const step = Math.min(20, Math.floor(770 / cols));
+  const step = Math.min(20, Math.floor(816 / cols));
   const gridW = cols * step;
-  const gx = 453 + (765 - gridW) / 2;
-  const gy = 76;
+  const gx = 432 + (816 - gridW) / 2;
+  const gy = 98;
   const size = step - 2.6;
   const rnd = random(name.join('').length * 97 + 19);
 
@@ -442,42 +440,11 @@ function header(theme, mode) {
   );
   c.add(`<g clip-path="url(#k)"><rect class="sweep" x="${num(gx - 180)}" y="${num(gy)}" width="160" height="${rows * step}" fill="url(#g)" opacity="0"/></g>`);
 
-  // Role & identity copy
-  c.add(c.text(835, 290, `${config.displayName}  //  ${config.role}`, { size: 20, bold: true, anchor: 'middle' }));
-  c.add(c.text(835, 322, config.subtitle, { size: 17, fill: theme.sub, anchor: 'middle' }));
+  // Clean subtitle & motto
+  c.add(c.text(840, 330, config.subtitle, { size: 19, bold: true, anchor: 'middle' }));
+  c.add(c.text(840, 366, 'Aim to better life', { size: 17, fill: theme.sub, anchor: 'middle' }));
 
-  // Creative Twist: Animated Streaming CDC Pipeline bar (PG_WAL -> PRISMIO -> SINK_OK)
-  const py = 356;
-  // Source Node (x=453..565, w=112)
-  c.add(c.rect(453, py, 112, 42, sq0, ` stroke="${theme.border}" stroke-width="1.5"`, 8));
-  c.add(c.rect(468, py + 15, 11, 11, theme.sq[2], '', 2.5));
-  c.add(c.text(487, py + 26, 'PG_WAL', { size: 15, bold: true }));
-
-  // Stream 1 (10 packet squares, x=583..738)
-  for (let i = 0; i < 10; i++) {
-    const sx = 583 + i * 16;
-    c.add(c.rect(sx, py + 15, 11, 11, sq0, '', 2.5));
-    c.add(c.rect(sx, py + 15, 11, 11, theme.sq[3], ` class="pkt" style="animation-delay:${num(i * 0.14)}s"`, 2.5));
-  }
-
-  // Center Hub Node (PRISMIO_CDC, x=756..912, w=156)
-  c.add(c.rect(756, py, 156, 42, mix(theme.card, theme.sq[1], 0.35), ` stroke="${theme.sq[3]}" stroke-width="1.8"`, 8));
-  c.add(c.rect(771, py + 15, 11, 11, theme.sq[3], ' class="pulse"', 2.5));
-  c.add(c.text(790, py + 26, 'PRISMIO_CDC', { size: 15, bold: true, fill: theme.sq[4] }));
-
-  // Stream 2 (10 packet squares, x=930..1085)
-  for (let i = 0; i < 10; i++) {
-    const sx = 930 + i * 16;
-    c.add(c.rect(sx, py + 15, 11, 11, sq0, '', 2.5));
-    c.add(c.rect(sx, py + 15, 11, 11, i === 9 ? theme.hi : theme.sq[4], ` class="pkt" style="animation-delay:${num(1.25 + i * 0.14)}s"`, 2.5));
-  }
-
-  // Sink Node (x=1102..1218, w=116)
-  c.add(c.rect(1102, py, 116, 42, sq0, ` stroke="${theme.border}" stroke-width="1.5"`, 8));
-  c.add(c.rect(1117, py + 15, 11, 11, theme.hi, ' class="pulse"', 2.5));
-  c.add(c.text(1136, py + 26, 'SINK_OK', { size: 15, bold: true }));
-
-  return c.finish(`${config.name} (${config.displayName}), ${config.role}, ${config.location}`);
+  return c.finish(`${config.name}, ${config.subtitle}, ${config.location}`);
 }
 
 /* ---------- 2. about (Dual-Branch git log --graph --all) ---------- */
