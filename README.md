@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=184be4e1"><img src="profile/cards/stats-light.svg?v=f1444c14" width="49%" alt="Stats: 482 commits, 14 PRs, 6 issues, 24 stars, 13 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=99d578b6"><img src="profile/cards/languages-light.svg?v=1f34d5f8" width="49%" alt="Languages: Jupyter Notebook 74%, Go 10%, Swift 7%, Python 4%, JavaScript 3%, Other 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg?v=7caa8ab4"><img src="profile/cards/stats-light.svg?v=f56326c5" width="49%" alt="Stats: 491 commits, 14 PRs, 6 issues, 24 stars, 13 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg?v=bac8f157"><img src="profile/cards/languages-light.svg?v=62708c98" width="49%" alt="Languages: Jupyter Notebook 73%, Go 10%, Swift 6%, Python 6%, JavaScript 4%, Other 1%"></picture>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=ee699393"><img src="profile/cards/streak-light.svg?v=dc1744ae" width="100%" alt="509 contributions, current streak 3 days, longest streak 9 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg?v=040ee7fc"><img src="profile/cards/streak-light.svg?v=92fa65a4" width="100%" alt="518 contributions, current streak 4 days, longest streak 9 days"></picture>
 </p>
 
 <p align="center">
